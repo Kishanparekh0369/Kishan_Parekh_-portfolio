@@ -63,7 +63,7 @@ export default function Hero() {
             <a href="#projects" className="btn btn-primary">
               <i className="fas fa-code" aria-hidden="true" /> View Projects
             </a>
-            <a href="resume/Kishan_Parekh_Resume_new.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+            <a href="resume/Kishan_Parekh_Resume_Mern.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
               <i className="fas fa-download" aria-hidden="true" /> Download Resume
             </a>
           </div>
