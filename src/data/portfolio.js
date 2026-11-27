@@ -299,6 +299,21 @@ export const PROJECTS = [
     },
   ],
 },
+  {
+  title: "StockPro – Smart Inventory & Business Management System",
+  img: "projects/SP.png",
+  alt: "StockPro Inventory and Business Management System Dashboard",
+  tech: ["MongoDB", "Express.js", "React.js", "Node.js"],
+  desc: "A full-stack inventory and business management application built using the MERN Stack. Features product, category, supplier, and customer management with complete CRUD operations. Includes purchase and sales workflows, automated stock updates, inventory tracking, low-stock alerts, invoice generation, role-based access control, and an interactive admin dashboard with business analytics and reporting.",
+  links: [
+    {
+      label: "View Source",
+      icon: "fab fa-github",
+      href: "https://github.com/Kishanparekh0369/StockPro",
+      variant: "btn-outline",
+    },
+  ],
+},
 
   {
     title: "Library Management System",
