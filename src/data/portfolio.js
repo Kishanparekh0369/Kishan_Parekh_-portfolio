@@ -314,6 +314,21 @@ export const PROJECTS = [
     },
   ],
 },
+  {
+  title: "TaskFlow AI – AI-Powered Project & Task Management Platform",
+  img: "projects/Task project.png",
+  alt: "TaskFlow AI Project and Task Management Dashboard",
+  tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Groq AI"],
+  desc: "A full-stack project and task management platform built using the MERN Stack. Features project and task CRUD, role-based access control, drag-and-drop Kanban boards, team collaboration, real-time notifications, and interactive analytics. Integrates Groq AI for intelligent task generation, project assistance, performance analysis, and smart reports.",
+  links: [
+    {
+      label: "View Source",
+      icon: "fab fa-github",
+      href: "https://github.com/Kishanparekh0369/TaskFlow-AI.git",
+      variant: "btn-outline",
+    },
+  ],
+},
 
   {
     title: "Library Management System",
